@@ -1,12 +1,12 @@
 # Bruna Zapata
 
-**`QA Engineer | Data & Analytics`**
+**`Data & Analytics | SQL | Python | Em transição para Analytics Engineer`**
 
 Tenho 23 anos e atualmente estou em transição de carreira para a área de Tecnologia, com foco em **Qualidade de Software (QA)** e **Engenharia de Dados/Analytics**. 
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e atuo como Assessora Digital no Itaú, onde desenvolvi forte base analítica, resolução de problemas e contato direto com sistemas e clientes.
+Sou estudante de Análise e Desenvolvimento de Sistemas e atuo como Assessora Digital no Itaú, desenvolvendo análise de dados, resolução de problemas e tomada de decisão baseada em informações.
 
-Estou construindo minha base técnica em:
+Atualmente estou focada em evoluir para construção de pipelines de dados e engenharia analítica construindo minha base técnica em:
 - Testes de Software (manuais e automatizados)
 - Análise de dados com SQL e Python
 - Testes de API (Postman)
@@ -18,22 +18,11 @@ Meu objetivo é atuar como **Analista de Engenharia de TI Jr**, aplicando qualid
 
 ### 🚀 Projetos em Destaque
 
-- 📊 **Análise de Dados com SQL**
-  - Queries analíticas (JOIN, CTE, agregações)
-  - Insights de negócio a partir de dados
+📊 **Análise de Transações Bancárias com SQL**  
+• Identificação de clientes mais valiosos e comportamento financeiro  
+• Detecção de possível churn (cliente de alto valor inativo)  
+• Uso de JOIN, CTE e agregações para geração de insights de negócio
 
-- 🧪 **Testes de API com Postman**
-  - Criação de coleções
-  - Validação de endpoints
-  - Testes automatizados básicos
-
-- 🤖 **Automação de Testes Playwright**
-  - Testes E2E (End-to-End)
-  - Validação de fluxos críticos
-
-- 🐍 **Análise com Python**
-  - Pandas para manipulação de dados
-  - Limpeza e transformação
 
 ---
 
