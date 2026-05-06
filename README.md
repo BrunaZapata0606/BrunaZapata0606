@@ -23,6 +23,8 @@ Meu objetivo é atuar como **Analista de Engenharia de TI Jr**, aplicando qualid
 • Detecção de possível churn (cliente de alto valor inativo)  
 • Uso de JOIN, CTE e agregações para geração de insights de negócio
 
+https://github.com/BrunaZapata0606/analise-transacoes-sql
+
 
 ---
 
